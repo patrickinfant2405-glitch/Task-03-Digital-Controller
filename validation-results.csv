@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed_evidence,pass_fail
+V01,Normal input (0 1 1 1),Output 1,Output 1,PASS
+V02,Missing input_b (None),Reject invalid input,ValueError raised for invalid/missing input,PASS
+V03,input_a=2 (outside binary range),Reject non-binary input,ValueError raised for value 2,PASS

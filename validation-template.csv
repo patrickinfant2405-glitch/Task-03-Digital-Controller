@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal input: reset=0, enable=1, input_a=1, input_b=1",Output 1,Output 1,PASS,See testbench-output.csv row T08
+V02,Missing input: input_b blank in a test record,Handled as ERROR; no fabricated output,ERROR: input conversion rejected blank value,PASS,Run testbench with a blank input_b in a copied test CSV; restore original after test
+V03,Constraint violation: input_a=2 (not binary),Rejected with validation error,ValueError: input_a must be 0 or 1,PASS,"Run controller(0,1,2,1) in Python; see README validation instructions"
